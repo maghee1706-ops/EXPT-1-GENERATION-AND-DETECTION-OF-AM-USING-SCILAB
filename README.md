@@ -60,11 +60,22 @@ PROCEDURE
  Save the file 
 # TABULATION
 
+<img width="877" height="1600" alt="24e054ca-c46e-4866-b0ab-e1904a4add8e" src="https://github.com/user-attachments/assets/00128560-4cab-4fff-8806-ed15079786c2" />
+
 # CALCULATION
+
+<img width="1600" height="1579" alt="dea0cf34-30f8-40a4-9c91-44cfc1a6ecea" src="https://github.com/user-attachments/assets/0ace4ca7-2851-47e3-8e3d-f741e99fa72a" />
+
+
+
+<img width="984" height="1600" alt="fba44eee-d767-488d-91b9-26acc7dba96d" src="https://github.com/user-attachments/assets/254839fc-0593-4265-9ec5-64c7bb05b75f" />
 
 # MODEL GRAPH 
 
-# RESULT
 
+<img width="1316" height="896" alt="5803b104-1a30-4ba9-99f8-993b9240fd31" src="https://github.com/user-attachments/assets/84c844d8-ec3c-429c-ad6a-80e85d082c82" />
+
+# RESULT
+Thus the amplitude modulated signal was successfully generated using scilab
 
 
